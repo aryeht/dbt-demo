@@ -1,0 +1,25 @@
+version: 2
+
+models:
+  - name: stg_transactions
+    columns:
+      - name: transaction_id
+        tests:
+          - unique
+          - not_null
+      - name: account_id
+        tests:
+          - relationships:
+              to: ref('stg_accounts')
+              field: account_id
+
+  - name: fct_transactions
+    columns:
+      - name: amount_usd
+        tests:
+          - not_null
+
+  - name: fct_daily_balances
+    columns:
+      - name: balance_usd
+        description: "The rolling balance of the account in USD."

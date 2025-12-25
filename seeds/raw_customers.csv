@@ -1,0 +1,4 @@
+customer_id,name,country,signup_date,referred_by
+C1,Alice,USA,2024-01-10,
+C2,Bob,Germany,2024-02-15,C1
+C3,Charlie,UK,2024-03-20,C1

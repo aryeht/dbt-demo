@@ -1,0 +1,38 @@
+# dbt artifacts
+logs/
+target/
+dbt_packages/
+dbt_modules/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.mypy_cache/
+.pytest_cache/
+
+# Databases
+*.duckdb
+
+# dbt connection profiles and user settings
+# It is best practice to keep these out of version control as they may contain credentials
+profiles.yml
+.user.yml
+
+# OS specific
+.DS_Store
+Thumbs.db

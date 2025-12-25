@@ -1,0 +1,4 @@
+promotion_id,promotion_name,discount_rate,start_date,active
+1,Holiday Bonus,0.05,2024-12-01,true
+2,New Year Special,0.10,2025-01-01,true
+3,Flash Sale,0.15,2025-01-15,false

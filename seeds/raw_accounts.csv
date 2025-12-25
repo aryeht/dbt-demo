@@ -1,0 +1,4 @@
+account_id,customer_id,account_status,opened_at
+A1,C1,active,2025-01-01
+A2,C2,active,2025-01-15
+A3,C3,active,2025-02-01
